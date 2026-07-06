@@ -1,0 +1,92 @@
+# .gitignore for DCA Transformer
+
+# Build directories
+build/
+build*/
+test_build/
+cmake-build-*/
+out/
+
+# Compiled Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+/dca_transformer
+/dca_tests
+/dca_benchmarks
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+!cmake/*.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+tests/test_output/
+tests/results/
+*.log
+*.txt
+!CMakeLists.txt
+!CMakeLists_*.txt
+!tests/data/*.txt
+
+# Benchmarks
+benchmarks/results/
+benchmarks/*.json
+
+# Documentation
+docs/_build/
+docs/.doctrees/
+
+# Models (don't commit model files)
+*.gguf
+*.safetensors
+*.bin
+*.pth
+*.pt
+models/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Package files
+*.tar.gz
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
